@@ -72,4 +72,4 @@ I'm at Saint Louis University, working on cybersecurity, agentic AI and blockcha
 <tr><td><b>Also</b></td><td>Ethereum, Arduino, Postman, Jest, Mocha, IFTTT, Git</td></tr>
 </table>
 
-I once coded for 36 hours straight to finish a project. If something here helped you, you can [buy me a coffee](https://www.buymeacoffee.com/adityaaravind). My résumé is in [Proof-of-work](https://github.com/adityaaravind/Proof-of-work).
+I once coded for 36 hours straight to finish a project. If something here helped you, you can [buy me a coffee](https://www.buymeacoffee.com/adityaaravind).
