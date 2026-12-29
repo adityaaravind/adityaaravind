@@ -1,51 +1,75 @@
-<h1 align="center">Hi 👋, I'm Aditya Aravind</h1>
-<h3 align="center">Saint Louis University</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=adityaaravind&label=Profile%20views&color=0e75b6&style=flat" alt="adityaaravind" /> </p>
-
-- 🔭 I’m currently working on [Cybersecurity, Agentic AI, Blockchain](https://github.com/adityaaravind/signing-firewall)
-
-- 🌱 I’m currently learning **Frameworks and AI**
-
-- 👨‍💻 All of my projects are available at [https://github.com/adityaaravind](https://github.com/adityaaravind)
-
-- 📝 I regularly write articles on [https://medium.com/@adityaaravind](https://medium.com/@adityaaravind)
-
-- 💬 Ask me about **Cybersecurity, Blockchain, Dapp, De-fi and Web development.**
-
-- 📫 How to reach me **adityamedepalli@outlook.com**
-
--📫 Portfolio Website -  https://adityamedepalli.netlify.app/
-
-- 📄 Know about my experiences [https://github.com/adityaaravind/Proof-of-work.git](https://github.com/adityaaravind/Proof-of-work.git)
-
-- ⚡ Fun fact **I went on to code for 36 hours for a project without sleep.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<<!--a href="https://twitter.com/mekoramas" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="mekoramas" height="30" width="40" /></a>--!>
-<a href="https://linkedin.com/in/adityaaravind" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="adityaaravind" height="30" width="40" /></a>
-<a href="https://instagram.com/sudodebian" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="sudodebian" height="30" width="40" /></a>
-<a href="https://medium.com/@adityaaravind" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@adityaaravind" height="30" width="40" /></a>
+<p>
+<a href="https://github.com/adityaaravind/arbor"><img src="tiles/a-arbor.svg" width="14.2%" align="top" alt="A, for Arbor" title="Arbor: a browser that draws your browsing as a tree"></a><a href="https://github.com/adityaaravind/needledrop"><img src="tiles/d-needledrop.svg" width="14.2%" align="top" alt="D, for Needledrop" title="Needledrop: a Spotify turntable for a Fire tablet"></a><a href="https://github.com/adityaaravind/php2shell-check"><img src="tiles/i-php2shell.svg" width="14.2%" align="top" alt="I, for php2shell-check" title="php2shell-check: finds PHP exposed to PHP2Shell"></a><a href="https://github.com/adityaaravind/okta-terraform-module"><img src="tiles/t-terraform.svg" width="14.2%" align="top" alt="T, for the Okta Terraform module" title="Okta Terraform module"></a><a href="https://github.com/adityaaravind/mcp-github-issues"><img src="tiles/y-issues.svg" width="14.2%" align="top" alt="Y, for mcp-github-issues" title="mcp-github-issues: GitHub issues as tools for AI agents"></a><a href="https://github.com/adityaaravind/qr-phishing-scanner"><img src="tiles/a-qr.svg" width="14.2%" align="top" alt="A, for QR Phishing Scanner" title="QR Phishing Scanner: see where a code goes before you open it"></a><a href="mailto:adityamedepalli@outlook.com"><img src="tiles/mail.svg" width="14.2%" align="top" alt="Email me" title="Email me"></a><a href="https://github.com/adityaaravind/andes-virus-assistant"><img src="tiles/a-andes.svg" width="14.2%" align="top" alt="A, for Andes Virus Assistant" title="Andes Virus Assistant: a hantavirus outbreak tracker"></a><a href="https://medium.com/@adityaaravind"><img src="tiles/r-writing.svg" width="14.2%" align="top" alt="R, for my writing on Medium" title="My writing on Medium"></a><a href="https://github.com/adityaaravind/auth0-ai-agent-scope-guard"><img src="tiles/a-scope.svg" width="14.2%" align="top" alt="A, for Auth0 AI agent scope guard" title="Auth0 scope guard: keeps AI agents to the access they need"></a><a href="https://github.com/adityaaravind/meridian"><img src="tiles/v-meridian.svg" width="14.2%" align="top" alt="V, for Meridian" title="Meridian: your WHOOP strap, without the subscription"></a><a href="https://github.com/adityaaravind/signing-firewall"><img src="tiles/i-firewall.svg" width="14.2%" align="top" alt="I, for Signing Firewall" title="Signing Firewall: blocks transfers that break the rules"></a><a href="https://github.com/adityaaravind/hunch"><img src="tiles/n-hunch.svg" width="14.2%" align="top" alt="N, for Hunch" title="Hunch: a small AI that learns a game from random button presses"></a><a href="https://adityamedepalli.netlify.app/"><img src="tiles/d-site.svg" width="14.2%" align="top" alt="D, for my portfolio site" title="My portfolio site"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://ifttt.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/ifttt/ifttt-ar21.svg" alt="ifttt" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mochajs.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="mocha" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://www.php.net/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://soliditylang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/solidity/solidity-original.svg" alt="solidity" width="40" height="40"/> </a> <a href="https://ethereum.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/ethereum/ethereum-icon.svg" alt="ethereum" width="40" height="40"/> </a> <a href="https://streamlit.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" alt="streamlit" width="40" height="40"/> </a> <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="github-actions" width="40" height="40"/> </a> <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="tailwindcss" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="nextjs" width="40" height="40"/> </a> </p>
-<br>
+# I'm Aditya Aravind. I build security tools, and apps I want to use myself.
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/adityaaravind"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="adityaaravind" /></a></p><br><br>
+I'm at Saint Louis University, working on cybersecurity, agentic AI and blockchain. Every letter above opens something I made or wrote, and the envelope reaches my inbox.
 
-<br>
+[Portfolio](https://adityamedepalli.netlify.app/) · [LinkedIn](https://linkedin.com/in/adityaaravind) · [Medium](https://medium.com/@adityaaravind) · [Instagram](https://instagram.com/sudodebian) · [Email](mailto:adityamedepalli@outlook.com)
 
-<br>
+## Apps and experiments
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=adityaaravind&show_icons=true&locale=en&layout=compact" alt="adityaaravind" /></p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/adityaaravind/meridian"><img src="shots/meridian.webp" alt="A still from the Meridian film"></a>
+<h3><a href="https://github.com/adityaaravind/meridian">Meridian</a></h3>
+<p>Sleep, recovery and strain from a WHOOP strap, worked out on your Android phone. It is free and needs no account. Not affiliated with WHOOP.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/adityaaravind/needledrop"><img src="shots/needledrop.webp" alt="Needledrop playing a record while three cats dance"></a>
+<h3><a href="https://github.com/adityaaravind/needledrop">Needledrop</a></h3>
+<p>A Spotify turntable for a Fire tablet. Drag the needle to any groove to play from there. Cats dance while the record spins.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/adityaaravind/arbor"><img src="shots/arbor.webp" alt="The Arbor browser with its vertical tabs"></a>
+<h3><a href="https://github.com/adityaaravind/arbor">Arbor</a></h3>
+<p>A browser that keeps your trail as a tree, and grades the security of every site in plain language. In beta for Linux, Windows and macOS.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/adityaaravind/hunch"><img src="shots/hunch.webp" alt="Hunch: the goal picture, the current game and the futures the model imagines"></a>
+<h3><a href="https://github.com/adityaaravind/hunch">Hunch</a></h3>
+<p>A small world model that learns a game from random button presses, then steers toward a goal picture. It trained in 16 minutes on a laptop GPU.</p>
+</td>
+</tr>
+</table>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=adityaaravind&show_icons=true&locale=en" alt="adityaaravind" /></p>
-<br>
+## Security tools
 
-<br>
+<table>
+<tr>
+<td width="84"><a href="https://github.com/adityaaravind/php2shell-check"><img src="tiles/i-php2shell.svg" width="64" alt="php2shell-check"></a></td>
+<td><b><a href="https://github.com/adityaaravind/php2shell-check">php2shell-check</a></b><br>Finds PHP exposed to PHP2Shell on machines, Docker images and running containers. Run it with <code>npx php2shell-check</code>.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/adityaaravind/signing-firewall"><img src="tiles/i-firewall.svg" width="64" alt="signing-firewall"></a></td>
+<td><b><a href="https://github.com/adityaaravind/signing-firewall">Signing Firewall</a></b><br>Sits in front of the system that sends money. Large transfers need two people, and a sudden burst freezes everything.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/adityaaravind/qr-phishing-scanner"><img src="tiles/a-qr.svg" width="64" alt="qr-phishing-scanner"></a></td>
+<td><b><a href="https://github.com/adityaaravind/qr-phishing-scanner">QR Phishing Scanner</a></b><br>Shows the real domain behind a QR code before you open it. <a href="https://adityaaravind.github.io/qr-phishing-scanner/">Try it in your browser</a>.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/adityaaravind/auth0-ai-agent-scope-guard"><img src="tiles/a-scope.svg" width="64" alt="auth0-ai-agent-scope-guard"></a></td>
+<td><b><a href="https://github.com/adityaaravind/auth0-ai-agent-scope-guard">Auth0 scope guard</a></b><br>Trims an AI agent's token to the access it is supposed to have, every time one is issued.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/adityaaravind/okta-terraform-module"><img src="tiles/t-terraform.svg" width="64" alt="okta-terraform-module"></a></td>
+<td><b><a href="https://github.com/adityaaravind/okta-terraform-module">Okta Terraform module</a></b><br>Gives each app its own group and its own sign-on policy, with MFA.</td>
+</tr>
+</table>
 
-<br>
+## What I work with
 
+<table>
+<tr><td><b>Languages</b></td><td>Python, TypeScript, JavaScript, Java, C, C++, C#, Dart, PHP, Solidity, Bash</td></tr>
+<tr><td><b>Apps and web</b></td><td>React, React Native, Next.js, Angular, Flutter, Node.js, FastAPI, .NET, Tailwind CSS, Streamlit</td></tr>
+<tr><td><b>Data and AI</b></td><td>TensorFlow, pandas, PostgreSQL, MySQL, MongoDB, Redis, SQLite, Oracle, Firebase</td></tr>
+<tr><td><b>Cloud and systems</b></td><td>AWS, Azure, Google Cloud, Docker, Kubernetes, GitHub Actions, Nginx, Linux, Heroku</td></tr>
+<tr><td><b>Also</b></td><td>Ethereum, Arduino, Postman, Jest, Mocha, IFTTT, Git</td></tr>
+</table>
+
+I once coded for 36 hours straight to finish a project. If something here helped you, you can [buy me a coffee](https://www.buymeacoffee.com/adityaaravind). My résumé is in [Proof-of-work](https://github.com/adityaaravind/Proof-of-work).
